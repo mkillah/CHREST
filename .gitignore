@@ -1,0 +1,22 @@
+# Python
+/venv/
+/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+
+# Jython
+.jython_cache/
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Saved models and graphs: large, and made again by training
+/models/
+
+# data/ is deliberately NOT ignored, so that it is uploaded to GitHub.
+# GitHub rejects files over 100 MB, and warns about files over 50 MB. If you
+# create one that large, add its path here.
