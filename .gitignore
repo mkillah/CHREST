@@ -14,6 +14,10 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
+# Generalization (Prolog) scripts: kept locally only
+/scripts/generalization.py
+/scripts/pair_mapping.py
+
 # Saved models and graphs: large, and made again by training
 /models/*
 !/models/chess_model_lichess.json
