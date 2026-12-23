@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pychrest"
-version = "0.1.0"
+version = "0.2.0"
 description = "The CHREST cognitive architecture in pure Python"
 requires-python = ">=3.10"
 dependencies = []
@@ -15,3 +15,6 @@ notebook = ["jupyter"]    # for notebooks/
 
 [tool.setuptools]
 packages = ["pychrest", "pychrest.domains"]
+
+[tool.setuptools.package-data]
+pychrest = ["models/*.json"]
